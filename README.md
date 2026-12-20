@@ -20,7 +20,7 @@
 |---|---|---|
 | 🚀 **Установщик** (рекомендуется) | [`Vega-Setup-0.4.0.exe`](../../releases/latest/download/Vega-Setup-0.4.0.exe) | 122,6 МБ |
 | 📦 **Портативная версия** | [`Vega-0.4.0-win-x64.zip`](../../releases/latest/download/Vega-0.4.0-win-x64.zip) | 159,1 МБ |
-| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.4.0.asar.gz`](../../releases/latest/download/Vega-Update-0.4.0.asar.gz) | 654 КБ |
+| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.4.0.asar.gz`](../../releases/latest/download/Vega-Update-0.4.0.asar.gz) | 652 КБ |
 | 🔐 **Контрольные суммы** | [`SHA256SUMS.txt`](../../releases/latest/download/SHA256SUMS.txt) | < 1 КБ |
 
 > [!IMPORTANT]
@@ -183,9 +183,9 @@
 ## 🔐 Проверка файлов (0.4.0)
 
 ```text
-81b101cb694e77a9d7cda6c3e73e20309031e724b1bb1e18a5be851b2b697ae6  Vega-Setup-0.4.0.exe
-8c53a51159399296563c3469dc556730b1743490ed25e2a3873a360a76650a16  Vega-0.4.0-win-x64.zip
-04d537c8c585809144779ec9b2a5b22571e16c4537986389cc6da389223ce9e7  Vega-Update-0.4.0.asar.gz
+f66283111ba3c7a49e3f9f19b7a8501aa2226650f79c636265c79ccdb69bd927  Vega-Setup-0.4.0.exe
+66bbed60abd38027e742a6046f4e25d65d3a74a4bf1ad5a1e68645f49dc0f0ef  Vega-0.4.0-win-x64.zip
+752e762a5d15b30d1191964db779541a6e884acbdcd9736fe8e151a945ee8252  Vega-Update-0.4.0.asar.gz
 ```
 
 Проверить скачанный файл в PowerShell:
