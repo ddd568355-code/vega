@@ -18,9 +18,9 @@
 
 | | Файл | Размер |
 |---|---|---|
-| 🚀 **Установщик** (рекомендуется) | [`Vega-Setup-0.5.1.exe`](../../releases/latest/download/Vega-Setup-0.5.1.exe) | 122.7 МБ |
+| 🚀 **Установщик** (рекомендуется) | [`Vega-Setup-0.5.1.exe`](../../releases/latest/download/Vega-Setup-0.5.1.exe) | 122.6 МБ |
 | 📦 **Портативная версия** | [`Vega-0.5.1-win-x64.zip`](../../releases/latest/download/Vega-0.5.1-win-x64.zip) | 159.1 МБ |
-| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.5.1.asar.gz`](../../releases/latest/download/Vega-Update-0.5.1.asar.gz) | 698 КБ |
+| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.5.1.asar.gz`](../../releases/latest/download/Vega-Update-0.5.1.asar.gz) | 699 КБ |
 | 🔐 **Контрольные суммы** | [`SHA256SUMS.txt`](../../releases/latest/download/SHA256SUMS.txt) | < 1 КБ |
 
 > [!IMPORTANT]
@@ -262,9 +262,9 @@
 ## 🔐 Проверка файлов (0.5.1)
 
 ```text
-d9207d23f69dd1a6aae0b38a524788084254ec63cbce2370821562e2ab5ea5c0  Vega-Setup-0.5.1.exe
-b64a68a8d336a97717a731aa14932b69db267580b25417ac5f6795ee23f46f6f  Vega-0.5.1-win-x64.zip
-bd5296af3d74b6a1c57e06f0b2864bdde92113a8f9973ddf4a6a29becbc22427  Vega-Update-0.5.1.asar.gz
+7cc55764f9e2313acc1afc7045a86f7e68f83e1485e6cc6440c5be3a21b417a3  Vega-Setup-0.5.1.exe
+3b0c044d9869750cda6c949adc010cecf8a2559a83415a2a61158d8f469b31b7  Vega-0.5.1-win-x64.zip
+f291bcbb6a465b167d0f0b1c4359d6912638881f54ded3e2893b0aad19d31a1e  Vega-Update-0.5.1.asar.gz
 ```
 
 Проверить скачанный файл в PowerShell:
