@@ -6,7 +6,7 @@
 
 **Spotify через YouTube Music · SoundCloud · сообщество Vega: профили, поиск людей и открытых плейлистов · полный микшер**
 
-[![Версия](https://img.shields.io/badge/версия-0.5.2-7c5cff?style=for-the-badge)](../../releases/latest)
+[![Версия](https://img.shields.io/badge/версия-0.5.3-7c5cff?style=for-the-badge)](../../releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#системные-требования)
 [![Закрытый код](https://img.shields.io/badge/исходный%20код-закрыт-4b5563?style=for-the-badge)](#важно-знать)
 
@@ -14,13 +14,13 @@
 
 ---
 
-## ⬇️ Скачать Vega 0.5.2
+## ⬇️ Скачать Vega 0.5.3
 
 | | Файл | Размер |
 |---|---|---|
-| 🚀 **Установщик** (рекомендуется) | [`Vega-Setup-0.5.2.exe`](../../releases/latest/download/Vega-Setup-0.5.2.exe) | 122.6 МБ |
-| 📦 **Портативная версия** | [`Vega-0.5.2-win-x64.zip`](../../releases/latest/download/Vega-0.5.2-win-x64.zip) | 159.1 МБ |
-| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.5.2.asar.gz`](../../releases/latest/download/Vega-Update-0.5.2.asar.gz) | 699 КБ |
+| 🚀 **Установщик** (рекомендуется) | [`Vega-Setup-0.5.3.exe`](../../releases/latest/download/Vega-Setup-0.5.3.exe) | 122.7 МБ |
+| 📦 **Портативная версия** | [`Vega-0.5.3-win-x64.zip`](../../releases/latest/download/Vega-0.5.3-win-x64.zip) | 159.1 МБ |
+| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.5.3.asar.gz`](../../releases/latest/download/Vega-Update-0.5.3.asar.gz) | 699 КБ |
 | 🔐 **Контрольные суммы** | [`SHA256SUMS.txt`](../../releases/latest/download/SHA256SUMS.txt) | < 1 КБ |
 
 > [!IMPORTANT]
@@ -44,11 +44,11 @@
 - **Установлена Vega 0.4.0 или 0.5.0:** в этих версиях был баг перезапуска после обновления
   (при обычном запуске без аргументов Vega закрывалась и не открывалась снова, данные при этом
   не терялись). Один раз скачайте и установите
-  [`Vega-Setup-0.5.2.exe`](../../releases/latest/download/Vega-Setup-0.5.2.exe) поверх старой
+  [`Vega-Setup-0.5.3.exe`](../../releases/latest/download/Vega-Setup-0.5.3.exe) поверх старой
   версии — настройки, профиль, плейлисты и статистика сохранятся. После этого автообновление
   работает штатно.
 - **Установлена Vega 0.3.0 или старше:** автообновления в них ещё не было. Один раз скачайте
-  и установите [`Vega-Setup-0.5.2.exe`](../../releases/latest/download/Vega-Setup-0.5.2.exe)
+  и установите [`Vega-Setup-0.5.3.exe`](../../releases/latest/download/Vega-Setup-0.5.3.exe)
   поверх старой версии — настройки, профиль, плейлисты и статистика сохранятся. Дальнейшие
   обновления будут приходить прямо в приложении.
 - **Зачем файл `Vega-Update-…asar.gz`:** это компактный пакет только с изменившимся кодом
@@ -195,7 +195,13 @@
 
 ---
 
-## 🆕 Что нового в 0.5.2
+## 🆕 Что нового в 0.5.3
+
+- **Фрагменты.** После окончания фрагмента Vega включает следующую песню, если повтор фрагмента выключен.
+- **Повтор очереди.** После последней песни Vega по умолчанию возвращается к первой.
+  Повтор можно выключить кнопкой плеера.
+
+### Профиль и плейлисты в 0.5.2
 
 - **Смена @ника.** Откройте «Настройка профиля» → «Сообщество Vega» → «Сменить ник».
   После смены старый ник сразу становится доступен другим.
@@ -266,18 +272,18 @@
 
 ---
 
-## 🔐 Проверка файлов (0.5.2)
+## 🔐 Проверка файлов (0.5.3)
 
 ```text
-48b5f477a08c89cc6646834a9506d78fb3446a7eb1142b626474fc7a146463ac  Vega-Setup-0.5.2.exe
-274bf850f576a67533267c81df6aeefbcafe6126340e9021f6ff20b06f3b5529  Vega-0.5.2-win-x64.zip
-d76448a39f8fbb2806132bff0b3182628e5e05205a1fe41cb2291cd08e7f42af  Vega-Update-0.5.2.asar.gz
+a717b210650c97868e65dc507a75611d7ab794c85e49c370f298641c8d08c79e  Vega-Setup-0.5.3.exe
+9f2514cdd008b6abd30403cf5315e53cd27eadece0b09592ffb4cfe3c8e1c3fe  Vega-0.5.3-win-x64.zip
+c5f565d44d1ae9177278d932ef2d5d0eefd1667cef5a040739cc9a8970dc460e  Vega-Update-0.5.3.asar.gz
 ```
 
 Проверить скачанный файл в PowerShell:
 
 ```powershell
-Get-FileHash .\Vega-Setup-0.5.2.exe -Algorithm SHA256
+Get-FileHash .\Vega-Setup-0.5.3.exe -Algorithm SHA256
 ```
 
 Актуальные контрольные суммы всегда прикреплены к релизу: [`SHA256SUMS.txt`](../../releases/latest/download/SHA256SUMS.txt).
@@ -312,6 +318,6 @@ Get-FileHash .\Vega-Setup-0.5.2.exe -Algorithm SHA256
 
 <div align="center">
 
-**Vega 0.5.2** · © 2026 SystemX
+**Vega 0.5.3** · © 2026 SystemX
 
 </div>
