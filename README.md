@@ -14,10 +14,6 @@
 
 ---
 
-## Vega для Android
-
-[Скачать APK для телефона или планшета](../../releases/download/android-v0.1.0/Vega-Android-0.1.0.apk). Требуется Android 7.0 или новее.
-
 ## ⬇️ Скачать Vega 0.5.3
 
 | | Файл | Размер |
