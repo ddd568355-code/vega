@@ -6,7 +6,7 @@
 
 **Spotify через YouTube Music · SoundCloud · сообщество Vega: профили, поиск людей и открытых плейлистов · полный микшер**
 
-[![Версия](https://img.shields.io/badge/версия-0.5.4-7c5cff?style=for-the-badge)](../../releases/latest)
+[![Версия](https://img.shields.io/badge/версия-0.5.5-7c5cff?style=for-the-badge)](../../releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#системные-требования)
 [![Закрытый код](https://img.shields.io/badge/исходный%20код-закрыт-4b5563?style=for-the-badge)](#важно-знать)
 
@@ -14,13 +14,13 @@
 
 ---
 
-## ⬇️ Скачать Vega 0.5.4
+## ⬇️ Скачать Vega 0.5.5
 
 | | Файл | Размер |
 |---|---|---|
-| 🚀 **Установщик** (рекомендуется) | [`Vega-Setup-0.5.4.exe`](../../releases/latest/download/Vega-Setup-0.5.4.exe) | 122.7 МБ |
-| 📦 **Портативная версия** | [`Vega-0.5.4-win-x64.zip`](../../releases/latest/download/Vega-0.5.4-win-x64.zip) | 159.2 МБ |
-| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.5.4.asar.gz`](../../releases/latest/download/Vega-Update-0.5.4.asar.gz) | 700 КБ |
+| 🚀 **Установщик** (рекомендуется) | [`Vega-Setup-0.5.5.exe`](../../releases/latest/download/Vega-Setup-0.5.5.exe) | 122.7 МБ |
+| 📦 **Портативная версия** | [`Vega-0.5.5-win-x64.zip`](../../releases/latest/download/Vega-0.5.5-win-x64.zip) | 159.2 МБ |
+| ⚡ **Обновление** (для уже установленной Vega) | [`Vega-Update-0.5.5.asar.gz`](../../releases/latest/download/Vega-Update-0.5.5.asar.gz) | 699 КБ |
 | 🔐 **Контрольные суммы** | [`SHA256SUMS.txt`](../../releases/latest/download/SHA256SUMS.txt) | < 1 КБ |
 
 > [!IMPORTANT]
@@ -44,11 +44,11 @@
 - **Установлена Vega 0.4.0 или 0.5.0:** в этих версиях был баг перезапуска после обновления
   (при обычном запуске без аргументов Vega закрывалась и не открывалась снова, данные при этом
   не терялись). Один раз скачайте и установите
-  [`Vega-Setup-0.5.4.exe`](../../releases/latest/download/Vega-Setup-0.5.4.exe) поверх старой
+  [`Vega-Setup-0.5.5.exe`](../../releases/latest/download/Vega-Setup-0.5.5.exe) поверх старой
   версии — настройки, профиль, плейлисты и статистика сохранятся. После этого автообновление
   работает штатно.
 - **Установлена Vega 0.3.0 или старше:** автообновления в них ещё не было. Один раз скачайте
-  и установите [`Vega-Setup-0.5.4.exe`](../../releases/latest/download/Vega-Setup-0.5.4.exe)
+  и установите [`Vega-Setup-0.5.5.exe`](../../releases/latest/download/Vega-Setup-0.5.5.exe)
   поверх старой версии — настройки, профиль, плейлисты и статистика сохранятся. Дальнейшие
   обновления будут приходить прямо в приложении.
 - **Зачем файл `Vega-Update-…asar.gz`:** это компактный пакет только с изменившимся кодом
@@ -195,7 +195,13 @@
 
 ---
 
-## 🆕 Что нового в 0.5.4
+## 🆕 Что нового в 0.5.5
+
+- **Панель громкости Windows.** Во время воспроизведения Windows получает название песни,
+  исполнителя и обложку. В системной панели можно поставить музыку на паузу, продолжить
+  воспроизведение и переключить трек.
+
+### Плейлисты в 0.5.4
 
 - **Плейлисты SoundCloud.** При открытии из поиска и импорте по ссылке Vega загружает
   данные всех доступных треков и сохраняет их порядок.
@@ -277,18 +283,18 @@
 
 ---
 
-## 🔐 Проверка файлов (0.5.4)
+## 🔐 Проверка файлов (0.5.5)
 
 ```text
-9740ab45fa5c3646de9292e54d09aef6bf4d8ca4aa2e4530ed8a3cfc9fc086f4  Vega-Setup-0.5.4.exe
-f8598434d305add45a74d16e259793f42c012615185e78def115fa95a7d8b15d  Vega-0.5.4-win-x64.zip
-a4a498dddf94ad9e017e57a88327929135ab7a5ccf3a01a5a083ccbbbcfba572  Vega-Update-0.5.4.asar.gz
+e50a59f1bfc6cda9e5f89c5a5994681ca5bd11431933680364b5acf529a1f6fd  Vega-Setup-0.5.5.exe
+54329da00e76a2ccbeb80f13f62e9b6fdc51a1b7ecc59287015adfd577d0dec3  Vega-0.5.5-win-x64.zip
+c155bddd43ee8abbd7753e7e3a219cfe6592a0210d0adab5eafc6667916d0fd0  Vega-Update-0.5.5.asar.gz
 ```
 
 Проверить скачанный файл в PowerShell:
 
 ```powershell
-Get-FileHash .\Vega-Setup-0.5.4.exe -Algorithm SHA256
+Get-FileHash .\Vega-Setup-0.5.5.exe -Algorithm SHA256
 ```
 
 Актуальные контрольные суммы всегда прикреплены к релизу: [`SHA256SUMS.txt`](../../releases/latest/download/SHA256SUMS.txt).
@@ -323,6 +329,6 @@ Get-FileHash .\Vega-Setup-0.5.4.exe -Algorithm SHA256
 
 <div align="center">
 
-**Vega 0.5.4** · © 2026 SystemX
+**Vega 0.5.5** · © 2026 SystemX
 
 </div>
